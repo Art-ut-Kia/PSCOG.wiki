@@ -53,6 +53,10 @@ The software loop is summarized by the following pseudo-code:
 ## Output waveform
 
 The following oscilloscope screen copy depicts the time behavior of the relay.
-The lower curve is the command of the relay (pin A0 of the Arduino)
-The upper curve is the output of the PSCOG (with a 5V input voltage rather than 28V).
+* The lower blue curve is the command of the relay (pin A0 of the Arduino)
+* The upper pink curve is the output of the PSCOG (with a 5V input voltage rather than 28V)
+
+It can be noticed that the delay from relay command up to contact closure is about 3.5 ms. In contrast, the delay between the release of the command and the relay contact opening is longer: about 8.5 ms. This is probably due to self inductance of the relay associated with the freewheel diode that doesn't dissipate much power.
+The global conclusion is that the actual cutoff duration is 5ms longer than the command issued from the Arduino. This supplemental delay is compensated for by the Arduino software.
+
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png" width="600"></p>

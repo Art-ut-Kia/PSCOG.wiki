@@ -5,7 +5,7 @@
 This project is a lab tool that is to be inserted between a 28V lab power supply and an equipment under test (EUT).
 It permits to generate short supply interruptions to assess the behaviour of the EUT:
 
-![PSCOG](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PSCOG.png)
+<p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PSCOG.png" width="300"></p>
 
 For instance, the Mil-Std-704 standard requires that an airborne equipment shall sustain power supply interruptions up to 50 ms.
 
@@ -22,18 +22,22 @@ Last, the arduino is supplied by the 28V input through a linear regulator.
 ## general schematic
 The following illustration depicts the relationchip between the relay, the arduino, the poty, the push button and the arduino:
 
-![general schematic](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png)
+<p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png" width="500"></p>
 
 ## 16A relay with its control transistor
 
 The following Cadsoft Eagle schematic details the cutoff circuitry:
 
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png" width="400">
+<p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png" width="400"></p>
 
 ## Arduino power supply
 
 The Vin power input of the arduino requires a 12V voltage. Rather than a regular LM7812, a zener diode plus a ballast NPN transistor is used. This authorizes to increase the input voltage up to 50V where an LM7812 only supports 35V:
 
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png" width="250">
+<p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png" width="250"></p>
 
-![Oscillogram](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png)
+## Software
+
+## Output waveform
+
+<p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png" width="600"></p>

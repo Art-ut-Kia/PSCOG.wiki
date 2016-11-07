@@ -3,7 +3,8 @@
 ## Abstract
 
 This project is a lab tool that is to be inserted between a 28V lab power supply and an equipment under test (EUT).
-It permits to generate short supply interruptions to assess the behaviour of the EUT.
+It permits to generate short supply interruptions to assess the behaviour of the EUT:
+![PSCOG](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PSCOG.png)
 For instance, Mil-Std-704 requires that an airborne equipment shall sustain power supply interruptions up to 50 ms.
 
 The PSCOG (Power Supply Cutoff Generator) permits to generate interruptions from 20ms to 50ms. This range can easily be adapted to other requirements.

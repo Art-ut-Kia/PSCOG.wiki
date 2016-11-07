@@ -52,4 +52,7 @@ The software loop is summarized by the following pseudo-code:
 
 ## Output waveform
 
+The following oscilloscope screen copy depicts the time behavior of the relay.
+The lower curve is the command of the relay (pin A0 of the Arduino)
+The upper curve is the output of the PSCOG (with a 5V input voltage rather than 28V).
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png" width="600"></p>

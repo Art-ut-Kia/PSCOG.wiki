@@ -4,29 +4,36 @@
 
 This project is a lab tool that is to be inserted between a 28V lab power supply and an equipment under test (EUT).
 It permits to generate short supply interruptions to assess the behaviour of the EUT:
+
 ![PSCOG](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PSCOG.png)
-For instance, Mil-Std-704 requires that an airborne equipment shall sustain power supply interruptions up to 50 ms.
+
+For instance, the Mil-Std-704 standard requires that an airborne equipment shall sustain power supply interruptions up to 50 ms.
 
 The PSCOG (Power Supply Cutoff Generator) permits to generate interruptions from 20ms to 50ms. This range can easily be adapted to other requirements.
 
 The Power Supply interruptions are performed by a regular (electromechanical) relay with a cutoff capability of 16A. The coil of this relay requires 5V voltage and drains 100mA. It is driven by a small signal NPN transistor that is itself commanded by an arduino UNO (the arduino digital outputs cannot supply such a current).
+
 The tuning of the interruption duration is performed by a poty which wiper voltage (0 to 5V) is acquired by an analog input of the arduino.
+
+The power supply interruption is triggered by the operator via a push button.
 
 Last, the arduino is supplied by the 28V input through a linear regulator.
 
 ## general schematic
+The following illustration depicts the relationchip between the relay, the arduino, the poty, the push button and the arduino:
 
 ![general schematic](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png)
 
-![Cutoff relay](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png)
+## 16A relay with its control transistor
 
-![Power Supply](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png)
+The following Cadsoft Eagle schematic details the cutoff circuitry:
 
-![Oscillogram](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png)
-![general schematic](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png)
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png" width="400">
 
-![Cutoff relay](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png)
+## Arduino power supply
 
-![Power Supply](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png)
+The Vin power input of the arduino requires a 12V voltage. Rather than a regular LM7812, a zener diode plus a ballast NPN transistor is used. This authorizes to increase the input voltage up to 50V where an LM7812 only supports 35V:
+
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png" width="250">
 
 ![Oscillogram](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/MicroCut.png)

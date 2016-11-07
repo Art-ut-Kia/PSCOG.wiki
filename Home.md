@@ -38,16 +38,17 @@ The Vin power input of the arduino requires a 12V voltage. Rather than a regular
 
 ## Software
 
-The software loop may be summarized by the following pseudo-code:
-start:
-   wait push button release;
-   wait push button press:
-   read poty position (0..1023);
-   scales the command to 20ms ... 50ms
-   send the command pulse to the relay with the commanded width
-   send a trace to the serial monitor
-   wait for 200 ms for debouncing
-   goto start
+The software loop is summarized by the following pseudo-code:
+
+>Start:
+>* wait for push button release
+>* wait for push button press
+>* read poty position (0..1023)
+>* scales the command to 20ms ... 50ms
+>* send the command pulse to the relay with the commanded width
+>* send a trace to the serial monitor
+>* wait for 200 ms for debouncing
+>* goto start
 
 ## Output waveform
 

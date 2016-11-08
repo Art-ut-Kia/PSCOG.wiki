@@ -2,6 +2,9 @@
 
 ## Abstract
 
+<p align="center">
+<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/%C2%B5Cut.jpg" width="250">
+</p>
 This project is a lab tool that is to be inserted between a 28V lab power supply and an equipment under test (EUT).
 It permits to generate short supply interruptions to assess the behaviour of the EUT:
 

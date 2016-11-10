@@ -4,12 +4,7 @@
 </p>
 
 ## The relay with its transistor
-<p align="center">
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/Relay.png" width="900">
-</p>
+![relay](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/Relay.png)
 
 ## The 28V => 12V Power Supply
-<p align="center">
-<img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/Power.png" width="900">
-</p>
-
+![power](https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/Power.png)

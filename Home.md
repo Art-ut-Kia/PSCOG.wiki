@@ -35,7 +35,7 @@ The following Cadsoft Eagle schematic details the cutoff circuitry:
 
 ## Arduino power supply
 
-The Vin power input of the arduino requires a 12V voltage. Rather than a regular LM7812, a zener diode plus a ballast NPN transistor is used. This authorizes to increase the input voltage up to 50V where an LM7812 only supports 35V:
+The Vin power input of the arduino requires a 12V voltage. Rather than a regular [LM7812](https://en.wikipedia.org/wiki/78xx), a zener diode plus a ballast NPN transistor is used. This authorizes to increase the input voltage up to 50V where an LM7812 only supports 35V:
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png" width="250"></p>
 

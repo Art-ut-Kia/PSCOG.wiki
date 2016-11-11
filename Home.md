@@ -27,11 +27,14 @@ The following illustration depicts the relationchips between the relay, the ardu
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png" width="500"></p>
 
-## 16A relay with its control transistor
+## The 16A relay with its control transistor
 
 The following Cadsoft Eagle schematic details the cutoff circuitry:
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/CutoffRelay.png" width="400"></p>
+
+The transistor base current is limited to 10 mA by a 470 Ohms resistor. Assuming a gain greater than 10 guarantees the transistor saturation.
+A freewheel diode is wired in parralel with the relay coil to avoid overvoltage when the current is switched off.
 
 ## Arduino power supply
 

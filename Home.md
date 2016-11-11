@@ -16,14 +16,14 @@ The PSCOG (Power Supply Cutoff Generator) permits to generate interruptions from
 
 The Power Supply interruptions are performed by a regular (electromechanical) relay with a cutoff capability of 16A. The coil of this relay requires 5V voltage and drains 100mA. It is driven by a small signal NPN transistor that is itself commanded by an arduino UNO (the arduino digital outputs cannot supply such a current).
 
-The tuning of the interruption duration is performed by a poty which wiper voltage (0 to 5V) is acquired by an analog input of the arduino.
+The tuning of the interruption duration is performed by a pot which wiper voltage (0 to 5V) is acquired by an analog input of the arduino.
 
 The power supply interruption is triggered by the operator via a push button.
 
 Last, the arduino is supplied by the 28V input through a linear regulator.
 
 ## General schematic
-The following illustration depicts the relationchips between the relay, the arduino, the poty, the push button, and the power supply:
+The following illustration depicts the relationchips between the relay, the arduino, the pot, the push button, and the power supply:
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png" width="500"></p>
 
@@ -51,7 +51,7 @@ The software loop is summarized by the following pseudo-code:
 >Start:
 >* wait for push button release
 >* wait for push button press
->* read the poty position (0..1023)
+>* read the pot position (0..1023)
 >* resize the command into (20ms ... 50ms)
 >* send the command pulse to the relay with the desired width
 >* send a trace to the serial monitor

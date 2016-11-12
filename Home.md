@@ -23,7 +23,7 @@ The power supply interruption is triggered by the operator via a push button.
 Last, the arduino is supplied by the 28V input through a linear regulator.
 
 ## General schematic
-The following illustration depicts the relationchips between the relay, the arduino, the pot, the push button, and the power supply:
+The following drawing depicts the relationchips between the relay, the arduino, the pot, the push button, and the power supply:
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/GeneralSchematic.png" width="500"></p>
 

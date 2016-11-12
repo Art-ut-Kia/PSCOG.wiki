@@ -10,7 +10,7 @@ It permits to generate short supply interruptions to assess the behaviour of the
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PSCOG.png" width="300"></p>
 
-For instance, the Mil-Std-704 standard requires that an airborne equipment shall sustain power supply interruptions up to 50 ms.
+For instance, the Mil-Std-704 standard requires that an airborne equipment shall support power supply interruptions up to 50 ms.
 
 The PSCOG (Power Supply Cutoff Generator) permits to generate interruptions from 20ms to 50ms. This range can easily be adapted to other requirements.
 

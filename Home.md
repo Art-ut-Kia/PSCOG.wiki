@@ -42,7 +42,7 @@ The Vin power input of the arduino requires a 12V voltage. Rather than a regular
 
 <p align="center"><img src="https://raw.githubusercontent.com/Art-ut-Kia/PSCOG/master/WikiIllustrations/PowerSupply.png" width="250"></p>
 
-Warning: when the relay is activated, the transistor dissipates (28V-16V)*100mA = 1.6W. Such a power cannot be sustained for more than a tenth of second. Do not increase the pulse width to more than half a second, otherwise the transistor will burn.
+Warning: when the relay is activated, the transistor dissipates (28V-12V)*100mA = 1.6W. Such a power cannot be sustained for more than a tenth of second. Do not increase the pulse width to more than half a second, otherwise the transistor will burn.
 
 ## Software
 
